@@ -21,6 +21,11 @@ the assets.
 python3 scripts/export_layers.py
 ```
 
+You will see something like this:
+
+![Screenshot from 2024-10-01 17-32-34](https://github.com/user-attachments/assets/aaeb7cbd-8c0a-4bdf-b98f-ed4bd1aab183)
+
+
 This one can take up to 2.5 hours to finish
 
 ## 5. Flagging assets
