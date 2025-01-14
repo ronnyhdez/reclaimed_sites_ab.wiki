@@ -30,5 +30,25 @@ This one can take up to 2.5 hours to finish
 
 ## 5. Flagging assets
 
+This corresponds to the script `scripts/flagging_assets.py` that it will create
+some flags for the observations that are going to be use for filtering.
+
+## 6. Create the sampler assets
+
+This is the filtering step and dates formatting to create the assets
+that will be run with the LEAFtoolbox sampler.
+
+## 7. Run the sampler
+
+For each asset and for each satellite product, we will have to run this
+script. It can take days to run the LEAFT-toolbox sampler over the
+1000 observations we have on each of the assets. 
+
+Sometimes, after long hours the API or process can stop. The script is
+created in such way that it will re-take the process where it was left.
+You will see something like this:
+
+![image](https://github.com/user-attachments/assets/98178194-313e-4b38-8e38-32483e4e8c84)
+
 
 
